@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uday K S | Premium Portfolio</title>
+
+<link rel="stylesheet" href="app.css">
+
+</head>
+
+<body>
+   
+
+    <div id="chatbot">
+  <div id="chat-header">🤖 Ask Me</div>
+  <div id="chat-body"></div>
+  <input id="chat-input" placeholder="Ask about Uday...">
+</div>
+
+<div id="loader">Loading Portfolio...</div>
+<button class="toggle">🌙</button>
+
+<header>
+  <h1>Uday K S</h1>
+  <p>Computer Science Student | Web Developer</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="home" class="hero">
+  <div class="profile-box">
+  <img src="https://res.cloudinary.com/drjrhqnzj/image/upload/v1771837601/profeile_photo_katitj.jpg" alt="Uday K S">
+</div>
+
+<h2>Hi, I'm <span>Uday K S</span></h2>
+<p>Turning ideas into code ⚡</p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+
+  <div class="skill"><span>HTML <b>95%</b></span><div class="bar"><div class="fill" data-width="95"></div></div></div>
+  <div class="skill"><span>CSS <b>90%</b></span><div class="bar"><div class="fill" data-width="90"></div></div></div>
+  <div class="skill"><span>JavaScript <b>85%</b></span><div class="bar"><div class="fill" data-width="85"></div></div></div>
+  <div class="skill"><span>Python <b>80%</b></span><div class="bar"><div class="fill" data-width="80"></div></div></div>
+  <div class="skill"><span>C++ <b>75%</b></span><div class="bar"><div class="fill" data-width="75"></div></div></div>
+
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="filter">
+    <button class="active" data-filter="all">All</button>
+    <button data-filter="web">Web</button>
+    <button data-filter="ai">AI</button>
+  </div>
+
+  <div class="grid">
+    <div class="card web">Portfolio Website</div>
+    <div class="card ai">AI Comparison Tool</div>
+    <div class="card web">Landing Page</div>
+    <div class="card web">Responsive Dashboard</div>
+  </div>
+</section>
+
+<section id="certificates">
+  <h2>Certificates</h2>
+
+  <div class="cert-grid">
+
+    <div class="cert-card" onclick="openCert('cert1.jpg')">
+      <h3>Web Development Bootcamp</h3>
+      <p>Udemy</p>
+      <span>2024</span>
+    </div>
+
+    <div class="cert-card" onclick="openCert('cert2.jpg')">
+      <h3>Python Programming</h3>
+      <p>Coursera</p>
+      <span>2024</span>
+    </div>
+
+    <div class="cert-card" onclick="openCert('cert3.jpg')">
+      <h3>MongoDB & Database Design</h3>
+      <p>MongoDB University</p>
+      <span>2025</span>
+    </div>
+
+    <div class="cert-card" onclick="openCert('cert4.jpg')">
+      <h3>AI Tools & Prompt Engineering</h3>
+      <p>Google / OpenAI</p>
+      <span>2025</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- Certificate Modal -->
+<div id="cert-modal">
+  <span onclick="closeCert()">✖</span>
+  <img id="cert-img">
+</div>
+
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>📧 kskiranuday@gmail.com</p>
+  <p>📱 8073176142</p>
+</section>
+
+<footer>© 2026 | Uday K S</footer>
+
+
+<script src="app.js"></script>
+</body>
+</html>
